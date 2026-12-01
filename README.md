@@ -1,16 +1,24 @@
-# final_project
+# Stress Management Application
 
-A new Flutter project.
+A [web/mobile] application that [one sentence on what it does, e.g., helps users track their stress levels and practice relaxation techniques].
+
+## About
+
+This project was built by a team of five students for our Software Engineering course. Throughout the semester, we practiced Agile workflows (sprints, user stories, and standups) and industry-standard practices such as version control with pull requests, code reviews, and testing.
+
+## Tech Stack
+
+[e.g., Python, Flask, SQLite, HTML/CSS]
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/benjaminponto/stress_managment_application.git
+cd stress_managment_application
+[install command]
+[run command]
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Team
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+ponto038, dange084, etzko009, ols00068, mart6482
